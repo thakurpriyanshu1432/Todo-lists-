@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(62, 61, 61);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+.todo-container {
+   
+    background-color: navajowhite;
+    padding: 25px;
+    border-radius: 15px;
+
+
+}
+.input-box > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.input-box input {
+    width: 80%;
+    height: 4rem;
+    border-radius: 5px;
+    border: none; 
+    margin-bottom: 10px;
+    outline: none;
+    text-align: center;
+    font-size: 22px;
+    color:rgb(239, 11, 11);
+    font-weight: 600;
+
+
+}
+
+.input-box button {
+    display: inline-block;
+    width: 18%;
+    padding: 20px 0;
+    border: none;
+    border-radius: 5px;
+    background-color: green;
+    color: white;
+    font-size: 1.3rem;
+
+
+}
+.todo-item-style {
+    
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+    width: 100%;
+    background-color: green;
+    color: white;
+    padding: 10px;
+    border-radius: 50px;
+    font-weight: 600;
+    letter-spacing: 1px;
+
+}
+
+.fa-trash {
+    float: right;
+    background-color: rgb(170, 65, 65);
+    cursor: pointer;
+    transition: 0.1s;
+    
+}
+.fa-trash:hover {
+    scale:1.2 ;
+}
+.fa-trash:active {
+    scale: 0.9;
+    color: red;
+}
+.edit-hide {
+    display: none;
+}
+.edit-show{
+    display: block;
+}
